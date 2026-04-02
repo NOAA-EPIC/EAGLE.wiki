@@ -1,6 +1,17 @@
 # Welcome to the EAGLE Wiki
 
-Welcome to the GitHub repository for Project EAGLE (Experimental AI Global and Limited-area Ensemble forecast system). EAGLE is a joint effort between NOAA Research Laboratories, the Earth Prediction Innovation Center (EPIC), and the National Weather Service, with the goal of providing the community with tools to develop, test, and deploy AI models for weather prediction. This repository contains configurations and workflows that guide users through a complete scientific machine learning pipeline, including environment creation, data preprocessing, model training, inference to generate forecasts, forecast verification, and visualization of results.
+Welcome to the GitHub repository for Project EAGLE (Experimental AI Global and Limited-area Ensemble forecast system). EAGLE is a joint effort between NOAA Research Laboratories, the Earth Prediction Innovation Center (EPIC), and the National Weather Service, with the goal of providing the community with tools to develop, test, and deploy AI models for weather prediction.
+
+This repository contains configuration and driver code for running an end-to-end machine learning pipeline for weather prediction. The pipeline is orchestrated using `make` targets and `uwtools`-based drivers, and provisions a self-contained set of conda environments to support each stage of the workflow. It includes configurations and workflows that guide users through a complete scientific machine learning process, from data preparation to model evaluation and visualization.
+
+A typical EAGLE workflow includes:
+
+- **Environment setup:** Creates the runtime environments used by each stage of the pipeline  
+- **Data preparation:** Provisions required static assets (e.g., grids and meshes) and produces Zarr-formatted datasets via `ufs2arco`  
+- **Model training:** Trains an Anemoi model using the prepared datasets, producing checkpoints for inference  
+- **Forecast generation:** Runs inference using `anemoi-inference` to generate forecast output  
+- **Postprocessing:** Converts forecast outputs into formats and structures expected by `wxvx`  
+- **Verification:** Runs `wxvx` against analysis and/or observations to produce MET statistics and visualizations  
 
 ---
 
