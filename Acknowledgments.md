@@ -30,5 +30,5 @@ Paul Madden (NOAA Global Systems Laboratory / Cooperative Institute for Research
 ---
 
 ## eagle-tools  
-NOAA Physical Sciences Laboratory  
+Tim Smith (NOAA Physical Sciences Laboratory)  
 - [GitHub](https://github.com/NOAA-PSL/eagle-tools)
