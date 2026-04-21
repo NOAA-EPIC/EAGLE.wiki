@@ -29,6 +29,6 @@ The EAGLE documentation provides comprehensive information on the workflow, incl
 | Version           | Description |
 |------------------|------------|
 | [Develop Branch](https://epic-eagle.readthedocs.io/en/latest/) | Documentation for the latest development version. May include gaps or in-progress updates. |
-| Latest Release | Documentation for the most recent stable release of EAGLE. |
+| [Release v1.0.0](https://epic-eagle.readthedocs.io/en/v1.0.0/) | Documentation for the v1.0.0 release of EAGLE. |
 
 --- 
