@@ -31,7 +31,7 @@ This repository contains configuration and driver code for running an end-to-end
 
 ## Contact Us
 
-- **Code Manager:** Mariah Pope (mariah.pope@noaa.gov)  
+- **Code Managers:** Mariah Pope (mariah.pope@noaa.gov) and David (Alex) Burrows (david.burrows@noaa.gov)
 - **User Support:** Post questions under [Discussions](https://github.com/NOAA-EPIC/EAGLE/discussions/categories/q-a) or email support.epic@noaa.gov
 
 ---
